@@ -24,6 +24,7 @@ Projet Maven multi-modules basé sur **Spring Boot 4.1.2**, **Spring Cloud 2025.
 - **`beneficiary-service`** (port `8081`) : Gestion des bénéficiaires (`PHYSIQUE` / `MORALE`), CQRS & Event Sourcing, validation simulée du RIB et serveur MCP (`/mcp`).
 - **`transfer-service`** (port `8082`) : Gestion des virements (`NORMAL` / `INSTANTANE`), montant `> 100 DH`, vérification simulée du solde, transitions d'état (`PENDING` -> `EXECUTED`, `REJECTED`, `CANCELED`) et serveur MCP (`/mcp`).
 - **`chat-bot-service`** (port `8083`) : Assistant conversationnel connecté à Ollama (`llama3.2`) et aux serveurs MCP métier.
+- **`frontend-angular`** (port `4200`) : Interface web Angular minimaliste connectée aux microservices via l'API Gateway (`http://localhost:8880`).
 
 ## Exécution & Tests
 
