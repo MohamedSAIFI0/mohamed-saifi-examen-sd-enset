@@ -1,0 +1,85 @@
+<div class="card">
+  <h2>Nouveau virement</h2>
+
+  @if (error) {
+    <div class="alert error">{{ error }}</div>
+  }
+  @if (message) {
+    <div class="alert success">{{ message }}</div>
+  }
+
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-grid">
+      <label>
+        Beneficiaire
+        <select [(ngModel)]="form.beneficiaryId" name="beneficiaryId" required>
+          @for (b of beneficiaries; track b.id) {
+            <option [value]="b.id">{{ b.nom }} {{ b.prenom }}</option>
+          }
+        </select>
+      </label>
+      <label>
+        RIB compte debite
+        <input type="text" [(ngModel)]="form.ribCompteDebite" name="ribCompteDebite" required />
+      </label>
+      <label>
+        Montant (DH, &gt; 100)
+        <input type="number" [(ngModel)]="form.montant" name="montant" required />
+      </label>
+      <label>
+        Type
+        <select [(ngModel)]="form.type" name="type">
+          <option value="NORMAL">NORMAL</option>
+          <option value="INSTANTANE">INSTANTANE</option>
+        </select>
+      </label>
+      <label>
+        Description
+        <input type="text" [(ngModel)]="form.description" name="description" placeholder="Ex: Loyer" />
+      </label>
+    </div>
+    <button type="submit" [disabled]="loading">Effectuer le virement</button>
+  </form>
+</div>
+
+<div class="card">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+    <h2 style="margin:0;">Historique des virements ({{ transfers.length }})</h2>
+    <button class="secondary small" (click)="loadAll()">Actualiser</button>
+  </div>
+
+  @if (transfers.length === 0) {
+    <p>Aucun virement enregistre.</p>
+  } @else {
+    <table>
+      <thead>
+        <tr>
+          <th>Montant</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Statut</th>
+          <th>Transitions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (t of transfers; track t.id) {
+          <tr>
+            <td>{{ t.montant }} DH</td>
+            <td>{{ t.type }}</td>
+            <td>{{ t.description || '-' }}</td>
+            <td><span class="badge" [ngClass]="t.statut">{{ t.statut }}</span></td>
+            <td>
+              @if (t.statut === 'PENDING') {
+                <button class="small" (click)="changeStatus(t.id, 'EXECUTED')">Executer</button>
+                <button class="danger small" (click)="changeStatus(t.id, 'REJECTED')">Rejeter</button>
+                <button class="secondary small" (click)="changeStatus(t.id, 'CANCELED')">Annuler</button>
+              } @else {
+                <span>Etat final</span>
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>

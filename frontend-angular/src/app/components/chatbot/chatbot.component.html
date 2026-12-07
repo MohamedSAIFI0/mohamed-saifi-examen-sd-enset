@@ -1,0 +1,40 @@
+<div class="card">
+  <h2>Assistant bancaire (Ollama + MCP)</h2>
+
+  @if (tools.length > 0) {
+    <div style="margin-bottom:14px; font-size:13px; color:#4b5563;">
+      Outils MCP connectes : {{ tools.length }}
+    </div>
+  }
+
+  @if (error) {
+    <div class="alert error">{{ error }}</div>
+  }
+
+  <div style="min-height:220px; max-height:380px; overflow-y:auto; border:1px solid #e5e7eb; border-radius:6px; padding:12px; margin-bottom:12px; background:#fafafa;">
+    @if (messages.length === 0) {
+      <p style="color:#6b7280; margin:0;">Posez une question sur les beneficiaires ou les virements.</p>
+    }
+    @for (m of messages; track $index) {
+      <div style="margin-bottom:10px;">
+        <strong>{{ m.role === 'user' ? 'Vous' : 'Assistant' }} :</strong>
+        <div style="white-space:pre-wrap; margin-top:4px;">{{ m.text }}</div>
+      </div>
+    }
+    @if (loading) {
+      <p style="color:#6b7280;">Reflexion en cours...</p>
+    }
+  </div>
+
+  <form (ngSubmit)="send()" style="display:flex; gap:8px;">
+    <input
+      type="text"
+      [(ngModel)]="question"
+      name="question"
+      placeholder="Ex: Liste tous les beneficiaires"
+      style="flex:1;"
+      required
+    />
+    <button type="submit" [disabled]="loading">Envoyer</button>
+  </form>
+</div>

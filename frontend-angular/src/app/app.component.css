@@ -1,0 +1,38 @@
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111827;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a.active {
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 600;
+}

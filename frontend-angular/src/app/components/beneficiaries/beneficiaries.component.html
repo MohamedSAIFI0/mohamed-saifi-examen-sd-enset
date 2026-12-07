@@ -1,0 +1,71 @@
+<div class="card">
+  <h2>Nouveau beneficiaire</h2>
+
+  @if (error) {
+    <div class="alert error">{{ error }}</div>
+  }
+  @if (message) {
+    <div class="alert success">{{ message }}</div>
+  }
+
+  <form (ngSubmit)="onSubmit()">
+    <div class="form-grid">
+      <label>
+        Nom
+        <input type="text" [(ngModel)]="form.nom" name="nom" required placeholder="Ex: Alami" />
+      </label>
+      <label>
+        Prenom
+        <input type="text" [(ngModel)]="form.prenom" name="prenom" placeholder="Ex: Youssef" />
+      </label>
+      <label>
+        RIB (24 chiffres)
+        <input type="text" [(ngModel)]="form.rib" name="rib" required placeholder="230780123456789012345678" />
+      </label>
+      <label>
+        Type de personne
+        <select [(ngModel)]="form.typePersonne" name="typePersonne">
+          <option value="PHYSIQUE">PHYSIQUE</option>
+          <option value="MORALE">MORALE</option>
+        </select>
+      </label>
+    </div>
+    <button type="submit" [disabled]="loading">Ajouter</button>
+  </form>
+</div>
+
+<div class="card">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+    <h2 style="margin:0;">Liste des beneficiaires ({{ beneficiaries.length }})</h2>
+    <button class="secondary small" (click)="loadBeneficiaries()">Actualiser</button>
+  </div>
+
+  @if (beneficiaries.length === 0) {
+    <p>Aucun beneficiaire enregistre.</p>
+  } @else {
+    <table>
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Prenom</th>
+          <th>RIB</th>
+          <th>Type</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (b of beneficiaries; track b.id) {
+          <tr>
+            <td>{{ b.nom }}</td>
+            <td>{{ b.prenom || '-' }}</td>
+            <td>{{ b.rib }}</td>
+            <td><span class="badge">{{ b.typePersonne }}</span></td>
+            <td>
+              <button class="danger small" (click)="delete(b.id)">Supprimer</button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>
