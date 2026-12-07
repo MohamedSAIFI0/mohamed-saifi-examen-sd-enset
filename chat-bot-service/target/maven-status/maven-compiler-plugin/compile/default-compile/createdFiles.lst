@@ -1,0 +1,5 @@
+ma\saifi\chatbotservice\dto\ChatRequestDTO.class
+ma\saifi\chatbotservice\agents\BankAssistantAgent.class
+ma\saifi\chatbotservice\ChatBotServiceApplication.class
+ma\saifi\chatbotservice\controllers\ChatBotController.class
+ma\saifi\chatbotservice\dto\ChatResponseDTO.class

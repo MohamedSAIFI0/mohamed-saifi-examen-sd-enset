@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: ma.saifi.transferservice.TransferAggregateTest
 -------------------------------------------------------------------------------
-Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.618 s -- in ma.saifi.transferservice.TransferAggregateTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.741 s -- in ma.saifi.transferservice.TransferAggregateTest

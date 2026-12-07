@@ -12,6 +12,8 @@ C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\entities\Transfer.java
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\handlers\TransferEventHandler.java
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\handlers\TransferQueryHandler.java
+C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\mcp\TransferMcpConfig.java
+C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\mcp\TransferMcpTools.java
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\queries\GetAllTransfersQuery.java
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\queries\GetTransferByIdQuery.java
 C:\Users\P15\Desktop\beneficiary-service\transfer-service\src\main\java\ma\saifi\transferservice\query\queries\GetTransfersByBeneficiaryQuery.java

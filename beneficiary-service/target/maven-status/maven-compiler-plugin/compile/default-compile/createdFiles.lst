@@ -8,10 +8,12 @@ ma\saifi\beneficiaryservice\commande\events\BeneficiaryDeletedEvent.class
 ma\saifi\beneficiaryservice\query\handlers\BeneficiaryQueryHandler.class
 ma\saifi\beneficiaryservice\commande\controllers\BeneficiaryCommandController.class
 ma\saifi\beneficiaryservice\query\entities\Beneficiary.class
+ma\saifi\beneficiaryservice\query\mcp\BeneficiaryMcpConfig.class
 ma\saifi\beneficiaryservice\commande\aggregates\BeneficiaryAggregate.class
 ma\saifi\beneficiaryservice\query\queries\GetBeneficiaryByIdQuery.class
 ma\saifi\beneficiaryservice\BeneficiaryServiceApplication.class
 ma\saifi\beneficiaryservice\dto\AddBeneficiaryRequestDTO.class
+ma\saifi\beneficiaryservice\query\mcp\BeneficiaryMcpTools.class
 ma\saifi\beneficiaryservice\query\repository\BeneficiaryRepository.class
 ma\saifi\beneficiaryservice\enums\PersonType.class
 ma\saifi\beneficiaryservice\query\entities\Beneficiary$BeneficiaryBuilder.class

@@ -14,8 +14,10 @@ ma\saifi\transferservice\query\queries\GetAllTransfersQuery.class
 ma\saifi\transferservice\commande\controllers\TransferCommandController.class
 ma\saifi\transferservice\query\queries\WatchTransferEventQuery.class
 ma\saifi\transferservice\enums\TransferType.class
+ma\saifi\transferservice\query\mcp\TransferMcpConfig.class
 ma\saifi\transferservice\query\queries\GetTransferByIdQuery.class
 ma\saifi\transferservice\query\handlers\TransferQueryHandler.class
+ma\saifi\transferservice\query\mcp\TransferMcpTools.class
 ma\saifi\transferservice\query\entities\Transfer.class
 ma\saifi\transferservice\query\handlers\TransferEventHandler.class
 ma\saifi\transferservice\query\queries\GetTransfersByBeneficiaryQuery.class

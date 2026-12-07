@@ -14,6 +14,8 @@ C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\sa
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\entities\Beneficiary.java
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\handlers\BeneficiaryEventHandler.java
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\handlers\BeneficiaryQueryHandler.java
+C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\mcp\BeneficiaryMcpConfig.java
+C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\mcp\BeneficiaryMcpTools.java
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\queries\GetAllBeneficiariesQuery.java
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\queries\GetBeneficiaryByIdQuery.java
 C:\Users\P15\Desktop\beneficiary-service\beneficiary-service\src\main\java\ma\saifi\beneficiaryservice\query\queries\WatchBeneficiaryEventQuery.java

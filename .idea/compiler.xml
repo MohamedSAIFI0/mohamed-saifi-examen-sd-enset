@@ -11,6 +11,7 @@
         </processorPath>
         <module name="beneficiary-service (1)" />
         <module name="transfer-service" />
+        <module name="chat-bot-service" />
       </profile>
     </annotationProcessing>
   </component>
@@ -18,6 +19,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="beneficiary-service" options="" />
       <module name="beneficiary-service (1)" options="-parameters" />
+      <module name="chat-bot-service" options="-parameters" />
       <module name="transfer-service" options="-parameters" />
     </option>
   </component>
