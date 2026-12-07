@@ -1,0 +1,48 @@
+{
+  "realm": "bank-realm",
+  "enabled": true,
+  "roles": {
+    "realm": [
+      { "name": "USER" },
+      { "name": "ADMIN" }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "bank-frontend",
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "redirectUris": ["http://localhost:4200/*"],
+      "webOrigins": ["http://localhost:4200"]
+    },
+    {
+      "clientId": "bank-gateway",
+      "bearerOnly": true
+    }
+  ],
+  "users": [
+    {
+      "username": "saifi",
+      "enabled": true,
+      "firstName": "Mohamed",
+      "lastName": "Saifi",
+      "email": "mohamed@saifi.ma",
+      "credentials": [
+        { "type": "password", "value": "1234", "temporary": false }
+      ],
+      "realmRoles": ["USER"]
+    },
+    {
+      "username": "admin",
+      "enabled": true,
+      "firstName": "Admin",
+      "lastName": "Banque",
+      "email": "admin@saifi.ma",
+      "credentials": [
+        { "type": "password", "value": "admin", "temporary": false }
+      ],
+      "realmRoles": ["ADMIN", "USER"]
+    }
+  ]
+}
