@@ -41,3 +41,7 @@ Lancer chaque module :
 
 - Swagger `beneficiary-service` : `http://localhost:8081/swagger-ui.html`
 - Swagger `transfer-service` : `http://localhost:8082/swagger-ui.html`
+
+
+- h2 database `beneficiary-db` : `http://localhost:8081/h2_console`
+- h2 database `transfer-db` : `http://localhost:8082/h2_console`
