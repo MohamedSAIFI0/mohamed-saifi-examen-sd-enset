@@ -8,10 +8,13 @@
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="beneficiary-service (1)" />
-        <module name="transfer-service" />
+        <module name="discovery-service" />
+        <module name="gateway-service" />
         <module name="chat-bot-service" />
+        <module name="transfer-service" />
       </profile>
     </annotationProcessing>
   </component>
@@ -20,6 +23,9 @@
       <module name="beneficiary-service" options="" />
       <module name="beneficiary-service (1)" options="-parameters" />
       <module name="chat-bot-service" options="-parameters" />
+      <module name="config-service" options="-parameters" />
+      <module name="discovery-service" options="-parameters" />
+      <module name="gateway-service" options="-parameters" />
       <module name="transfer-service" options="-parameters" />
     </option>
   </component>
